@@ -1,0 +1,2 @@
+# Maison Beauty Studio | Profitability
+Fictional scenario: service pricing does not reflect variable labor and supplies. Investigate service-level contribution and fixed costs. Model: $100 price, $40 variable cost, 200 monthly services, $6,000 fixed costs. Modeled profit $6,000; break-even 100 services. Use `models.salon_margin` to test pricing and demand. Recommend validating appointment and commission records before changing prices. Next: add service-level CSV data and demand sensitivity; measure actual results only in an authorized pilot.

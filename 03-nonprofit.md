@@ -1,0 +1,2 @@
+# Community Roots Foundation | Grant stewardship
+Fictional scenario: $500k grant budget and $270k eligible spending; $230k remaining, 54% utilized. Use `models.grant_budget`. Review eligibility and payroll allocations against grant terms; remaining budget is not necessarily available cash or restricted net assets. Next: implement grant dimensions, restriction releases and functional expense allocation; validate against accounting policy.

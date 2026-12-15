@@ -1,0 +1,138 @@
+{
+  "name": "Lynjaé Scott",
+  "headline": "Finance in Practice.",
+  "intro": "A journal of finance, accounting, mathematics and the systems behind better business decisions.",
+  "cases": [
+    {
+      "name": "Maison Beauty Studio",
+      "title": "The price of profitability",
+      "icon": "✂",
+      "org": "Small business",
+      "problem": "Service pricing may not cover stylist labor, supplies and fixed overhead.",
+      "method": "Separate variable costs from fixed costs; measure contribution per appointment and break-even volume.",
+      "rec": "Validate appointment records and commissions before changing prices. Track service-level margins.",
+      "fields": [
+        "Service price",
+        "Variable cost",
+        "Monthly services",
+        "Fixed costs"
+      ],
+      "formula": "(price − variable cost) × services − fixed costs",
+      "statement": {
+        "revenue": 30000.0,
+        "expenses": 16500.0,
+        "net": 13500.0,
+        "assets": 51500.0,
+        "liabilities": 0.0,
+        "equity": 51500.0
+      },
+      "ledger": {
+        "Capital": -40000.0,
+        "Cash": 46500.0,
+        "Cost of goods sold": 3000.0,
+        "Inventory": 5000.0,
+        "Owner draws": 2000.0,
+        "Product sales": -6000.0,
+        "Rent": 4500.0,
+        "Service revenue": -24000.0,
+        "Stylist commissions": 9000.0
+      }
+    },
+    {
+      "name": "Aurelia Retail Group",
+      "title": "Where is the cash?",
+      "icon": "▤",
+      "org": "Corporate",
+      "problem": "Slow collections and repetitive bank entry constrain working capital.",
+      "method": "Model days sales outstanding (DSO), prioritize overdue invoices and review bank transactions before posting.",
+      "rec": "Build an aging report, match invoices and benchmark collection performance.",
+      "fields": [
+        "Annual credit sales",
+        "Current DSO",
+        "Target DSO"
+      ],
+      "formula": "Annual credit sales ÷ 365 × (current DSO − target DSO)",
+      "statement": {
+        "revenue": 1200000.0,
+        "expenses": 630000.0,
+        "net": 570000.0,
+        "assets": 3270000.0,
+        "liabilities": 700000.0,
+        "equity": 2570000.0
+      },
+      "ledger": {
+        "Cash": 2760000.0,
+        "Cost of goods sold": 540000.0,
+        "Inventory": 160000.0,
+        "Payables": -700000.0,
+        "Receivables": 350000.0,
+        "Rent": 90000.0,
+        "Revenue": -1200000.0,
+        "Shareholder capital": -2000000.0
+      }
+    },
+    {
+      "name": "Community Roots Foundation",
+      "title": "Funding the mission",
+      "icon": "✳",
+      "org": "Nonprofit",
+      "problem": "Grant spending needs to be monitored against award conditions and program budgets.",
+      "method": "Compare eligible expenditure against award amount; review payroll allocation and restrictions.",
+      "rec": "Validate eligibility, implement grant dimensions and restriction releases, and report to the board.",
+      "fields": [
+        "Grant award",
+        "Eligible expenditure"
+      ],
+      "formula": "Award − eligible expenditure",
+      "statement": {
+        "revenue": 230000.0,
+        "expenses": 107000.0,
+        "net": 123000.0,
+        "assets": 323000.0,
+        "liabilities": 0.0,
+        "equity": 323000.0
+      },
+      "ledger": {
+        "Cash": 323000.0,
+        "Donations": -80000.0,
+        "Grant support": -150000.0,
+        "Opening net assets": -200000.0,
+        "Program expenses": 95000.0,
+        "Rent": 12000.0
+      }
+    }
+  ],
+  "github": "",
+  "experience": [
+    [
+      "$40M+",
+      "Receivables portfolio overseen"
+    ],
+    [
+      "25%",
+      "Reduction in reporting errors"
+    ],
+    [
+      "15%",
+      "Reduction in delinquency"
+    ]
+  ],
+  "bio": "Eight-plus years across accounting, receivables, payables, collections, reconciliations and financial operations. My work combines financial leadership with process improvement and accounting systems. Currently pursuing graduate accounting studies, CPA preparation and mathematics and programming coursework.",
+  "roles": [
+    [
+      "Dutchie",
+      "Accounts Receivable Manager · 2022–2024",
+      "Led collections, cash posting and reconciliations; reported forecasting and variance analysis to finance leadership."
+    ],
+    [
+      "Redwood Family Care Network",
+      "Accounts Receivable Manager · 2024",
+      "Managed multi-entity billing, payments and reconciliations."
+    ],
+    [
+      "Five9",
+      "Collections Manager · 2020–2022",
+      "Automated invoicing workflows and supported internal controls."
+    ]
+  ]
+}

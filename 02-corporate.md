@@ -1,0 +1,2 @@
+# Aurelia Retail Group | Working capital and automation
+Fictional scenario: 62-day DSO and repetitive bank entry. At $25m annual credit sales, a 38-day target implies approximately $1.64m potential cash release, assuming stable sales. Not profit or achieved results. Use `models.working_capital` and `workflow.review`. Confirm invoice matching before posting; duplicate references are blocked. Next: implement aging, invoice matching, and benchmark accuracy and time against a manual baseline.
